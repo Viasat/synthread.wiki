@@ -1,8 +1,8 @@
 # Synthread Docs
-## Conventions and Suggestions
-TODO: copy suggestions from README
+## Conventions
+_TODO: copy from README_
 
-## Quick Reference:
+## Quick Reference
 ### Control Flow Macros
 These macros aid in control flow in some way and do not change change the threaded topic. 
 ```clojure
