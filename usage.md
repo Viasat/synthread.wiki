@@ -72,7 +72,8 @@
    example:
    ```clojure
    (-> {:a 1 :b 2}
-       (->/as (-> vals (->/apply max) max-val)  ;; use functions on topic
+       ;; use of a function while destructuring
+       (->/as (-> vals (->/apply max) max-val)
        (->/when (> max-val 10)
            (assoc :large-val true))))
    ```
@@ -110,7 +111,7 @@
    (-> {:a 1 :b 2}
        (->/aside topic        ;; note the body is entirely unthreaded
        (prn :topic topic)
-       (println "Note: b is currently" (:b topic))) ;; return value is ignored
+       (println "Note: b is currently" (:b topic))) ;; return is ignored
        (->/update :a inc))
    ```
 
