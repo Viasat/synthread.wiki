@@ -43,7 +43,7 @@ threaded forms.
    (->/reset t value) ; replace t with value 
    (->/apply t f arg*)
    (->/aside t form*)
-   (->/as t form*)
+   (->/as t binding form*)
    (->/fn [] form*)
 ```
 
