@@ -17,7 +17,7 @@ the threaded topic.
 ```
 
 ## Updater Macros
-These macros make it convenient to update just a part of the overall
+These macros make it convenient to update a part of the overall
 topic by threading just that part through their body.
 ```clojure
    (->/update t key1 form1, key2 form2, ...)
@@ -28,12 +28,13 @@ topic by threading just that part through their body.
    (->/nth t form*)
    (->/last t form*)
 
-   (->/each t form*)
-   (->/each-as t binding form*)
    (->/take t form*)
    (->/drop t form*)
    (->/butlast t form*)
    (->/rest t form*)
+
+   (->/each t form*)
+   (->/each-as t binding form*)
 ```
 
 ## Supporting Macros and Functions
