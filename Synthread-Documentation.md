@@ -1,4 +1,3 @@
-# Synthread Docs
 ## Conventions
 _TODO: copy from README_
 
